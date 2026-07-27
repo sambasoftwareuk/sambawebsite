@@ -1,15 +1,10 @@
-import { Footer } from "@/components/layout/footer";
-import { Navbar } from "@/components/layout/navbar";
+import { PageLayout } from "@/components/layout/page-layout";
 import { PortfolioSection } from "@/sections/portfolio-section";
 
 export default function WorksPage() {
   return (
-    <>
-      <Navbar />
-      <main>
-        <PortfolioSection />
-      </main>
-      <Footer />
-    </>
+    <PageLayout>
+      <PortfolioSection />
+    </PageLayout>
   );
 }

@@ -1,15 +1,10 @@
-import { Footer } from "@/components/layout/footer";
-import { Navbar } from "@/components/layout/navbar";
+import { PageLayout } from "@/components/layout/page-layout";
 import { ContactSection } from "@/sections/contact-section";
 
 export default function ContactPage() {
   return (
-    <>
-      <Navbar />
-      <main>
-        <ContactSection />
-      </main>
-      <Footer />
-    </>
+    <PageLayout>
+      <ContactSection />
+    </PageLayout>
   );
 }

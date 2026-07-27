@@ -3,8 +3,7 @@ import Image from "next/image";
 import { notFound } from "next/navigation";
 
 import { projects } from "@/data/projects";
-import { Footer } from "@/components/layout/footer";
-import { Navbar } from "@/components/layout/navbar";
+import { PageLayout } from "@/components/layout/page-layout";
 import { ButtonLink } from "@/components/ui/button-link";
 import { Container } from "@/components/ui/container";
 
@@ -21,9 +20,8 @@ export default async function ProjectDetailPage({ params }: ProjectDetailPagePro
   }
 
   return (
-    <>
-      <Navbar />
-      <main className="py-16 sm:py-20">
+    <PageLayout>
+      <div className="py-16 sm:py-20">
         <Container>
           <div className="mx-auto max-w-4xl">
             <Link
@@ -71,8 +69,7 @@ export default async function ProjectDetailPage({ params }: ProjectDetailPagePro
             </div>
           </div>
         </Container>
-      </main>
-      <Footer />
-    </>
+      </div>
+    </PageLayout>
   );
 }
