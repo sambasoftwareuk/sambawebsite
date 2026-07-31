@@ -16,7 +16,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://sambawebsite.agency"),
+  metadataBase: new URL("https://sambawebsite-chi.vercel.app"),
   title: {
     default: "Samba Website | Premium Web Development Agency",
     template: "%s | Samba Website",
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     title: "Samba Website | Premium Web Development Agency",
     description:
       "Modern websites and e-commerce experiences crafted to convert and scale.",
-    url: "https://sambawebsite.agency",
+    url: "https://sambawebsite-so.vercel.app",
     siteName: "Samba Website",
     type: "website",
     locale: "en_US",
