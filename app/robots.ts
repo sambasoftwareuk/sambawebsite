@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://sambawebsite.agency/sitemap.xml",
+    sitemap: "https://sambawebsite-chi.vercel.app/sitemap.xml",
   };
 }
