@@ -1,5 +1,8 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+
+import { Footer } from "@/components/layout/footer";
+import { Navbar } from "@/components/layout/navbar";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -13,7 +16,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://sambawebsite.agency"),
+  metadataBase: new URL("https://sambawebsite-chi.vercel.app"),
   title: {
     default: "Samba Website | Premium Web Development Agency",
     template: "%s | Samba Website",
@@ -32,7 +35,7 @@ export const metadata: Metadata = {
     title: "Samba Website | Premium Web Development Agency",
     description:
       "Modern websites and e-commerce experiences crafted to convert and scale.",
-    url: "https://sambawebsite.agency",
+    url: "https://sambawebsite-so.vercel.app",
     siteName: "Samba Website",
     type: "website",
     locale: "en_US",
@@ -54,9 +57,13 @@ export default function RootLayout({
     <html
       lang="en"
       data-scroll-behavior="smooth"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      className={`${geistSans.variable} ${geistMono.variable} antialiased`}
     >
-      <body className="min-h-full bg-background text-foreground">{children}</body>
+      <body className="flex min-h-screen flex-col bg-background text-foreground">
+        <Navbar />
+        <main className="flex-1">{children}</main>
+        <Footer />
+      </body>
     </html>
   );
 }
