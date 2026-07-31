@@ -8,7 +8,7 @@ export default function Home() {
     <>
       <HeroSection />
       <ServicesSection />
-      <PortfolioSection limit={4} showViewAll />
+      <PortfolioSection limit={6} showViewAll />
       <CtaSection />
     </>
   );

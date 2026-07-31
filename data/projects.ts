@@ -70,18 +70,4 @@ export const projects: Project[] = [
       "Content Architecture",
     ],
   },
-  {
-    id: "samba-website",
-    title: "Samba Website Agency Site",
-    description:
-      "Our own agency website built to showcase services, portfolio, and conversion-focused user journeys for new clients.",
-    image: "/file.svg",
-    link: "https://sambawebsite-chi.vercel.app",
-    techStack: [
-      "Next.js App Router",
-      "TypeScript",
-      "Tailwind CSS",
-      "UI/UX Design",
-    ],
-  },
 ];
