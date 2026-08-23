@@ -7,6 +7,14 @@ import { useState } from "react";
 import { Container } from "@/components/ui/container";
 import { navItems } from "@/lib/site-data";
 
+function isNavItemActive(pathname: string, href: string) {
+  if (href === "/") {
+    return pathname === "/";
+  }
+
+  return pathname === href || pathname.startsWith(`${href}/`);
+}
+
 export function Navbar() {
   const pathname = usePathname();
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -28,7 +36,9 @@ export function Navbar() {
               key={item.href}
               href={item.href}
               className={`text-sm font-medium transition-colors duration-300 hover:text-foreground ${
-                pathname === item.href ? "text-foreground" : "text-muted"
+                isNavItemActive(pathname, item.href)
+                  ? "text-brand"
+                  : "text-muted"
               }`}
             >
               {item.label}
@@ -77,8 +87,8 @@ export function Navbar() {
                   href={item.href}
                   onClick={() => setIsMobileMenuOpen(false)}
                   className={`rounded-lg px-3 py-2 text-sm font-medium transition-colors ${
-                    pathname === item.href
-                      ? "bg-brand-soft/60 text-foreground"
+                    isNavItemActive(pathname, item.href)
+                      ? "bg-brand-soft/60 text-brand"
                       : "text-muted hover:bg-brand-soft/40 hover:text-foreground"
                   }`}
                 >
