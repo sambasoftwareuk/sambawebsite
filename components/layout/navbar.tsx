@@ -37,7 +37,7 @@ export function Navbar() {
               href={item.href}
               className={`text-sm font-medium transition-colors duration-300 hover:text-foreground ${
                 isNavItemActive(pathname, item.href)
-                  ? "text-foreground"
+                  ? "text-brand"
                   : "text-muted"
               }`}
             >
@@ -88,7 +88,7 @@ export function Navbar() {
                   onClick={() => setIsMobileMenuOpen(false)}
                   className={`rounded-lg px-3 py-2 text-sm font-medium transition-colors ${
                     isNavItemActive(pathname, item.href)
-                      ? "bg-brand-soft/60 text-foreground"
+                      ? "bg-brand-soft/60 text-brand"
                       : "text-muted hover:bg-brand-soft/40 hover:text-foreground"
                   }`}
                 >
